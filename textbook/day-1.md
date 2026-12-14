@@ -40,4 +40,11 @@ Lebih kearah deploy hasil project
 2. implementasi/praktek
 3. sampai ke deploy dan maintenance 
 
-## Repo
+## Kiro
+1. specs kayak buku manual awal (starter guide)
+2. MCP (model control protocol), seperti jembatan antar ai dan software.
+3. Kiro Power itu seperti agent spesialis.
+ - promtz.dev (gudang promt)
+ # Manfaat Kiro
+ 1. mempermudah.
+ 2. 
